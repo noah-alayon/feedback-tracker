@@ -1,11 +1,11 @@
 import "../App.css"
 
-function ButtonCard({ image, buttonText }) {
+function ButtonCard({ image, buttonText, onClick }) {
   return (
     <>
       <div className='card'>
         <img src={image}/>
-        <button>{buttonText}</button>
+        <button onClick={onClick}>{buttonText}</button>
       </div>
     </>
   )
