@@ -3,7 +3,6 @@ body {
 }
 
 header {
-    margin-bottom: 16px;
     background-color: cyan;
 }
 
@@ -25,15 +24,23 @@ main {
 
 .card {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     border: 2px solid skyblue;
     border-radius: 16px;
     background-color: lightskyblue;
+    padding: 4px;
+}
+
+.card button {
+    margin: 24px;
+    margin-bottom: 0;
+    font-size: 24px;
 }
 
 img {
     width: 50%;
-    height: 80%;
+    height: 50%;
     object-fit: contain;
 }
